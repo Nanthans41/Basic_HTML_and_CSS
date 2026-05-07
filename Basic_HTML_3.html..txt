@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Basic HTML and CSS</title>
+<style>
+body{backgroud-colour: #f4f4f4;
+font-family: Arial,
+sans-serif;
+text-align: center;
+padding-yop: 50px;
+}
+/*requirement 3: Utilizing font colors of your choosinf g*/.content-box{
+color: #2c3e50;
+background-color: white;
+border: 2px solid #3498db;
+padding: 20px;
+width: 50%;
+marqin: 0 auto;
+border-radius: 10px;
+}
+h1{color: #e67e22;}
+</style>
+</head>
+<body>
+<div class="content-box">
+<h1>Welcome to my project <h1>
+<p> This is a basic HTML file demonstration internal CSS styling.</p>
+</div>
+</body>\</html>
